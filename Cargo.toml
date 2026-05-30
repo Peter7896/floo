@@ -24,7 +24,7 @@ bundled = ["rusqlite/bundled"]
 # environments. Do not enable them in production or local development 
 # unless you are replicating a specific GitHub Actions pipeline.
 # ============================================================================
-test-docker-linux = []
+test-docker-linux-bash = []
 
 [dependencies]
 clap = { version = "4.6.1", features = ["derive"] }
